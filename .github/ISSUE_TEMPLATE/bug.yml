@@ -51,16 +51,21 @@ body:
   - type: dropdown
     id: os
     attributes:
-      label: OS
+      label: OS (optional)
       options:
         - macOS
         - Linux
         - Windows (WSL2)
         - Other
-    validations:
-      required: true
   - type: input
     id: cursor_version
     attributes:
       label: Cursor version (optional)
       placeholder: e.g. from Cursor → About
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or videos (optional)
+      description: Drag and drop or paste images/videos here (GitHub attaches them to the issue). Redact secrets and internal data first.
+      placeholder: |
+        e.g. screenshot of the error, short screen recording of the failing step…
