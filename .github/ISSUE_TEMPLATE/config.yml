@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and help (Discussions → Q&A)
+    url: https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=q-a
+    about: How do I install this, adapt it to my team, or use a skill? Start here — not in Issues.
+  - name: Ideas for skills or improvements (Discussions → Ideas)
+    url: https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=ideas
+    about: Propose a new skill, workflow, or README improvement before opening an issue.
+  - name: Show and tell (Discussions)
+    url: https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=show-and-tell
+    about: Share how you adapted agents, rules, or skills in your context.
