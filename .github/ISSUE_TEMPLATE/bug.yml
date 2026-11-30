@@ -1,35 +1,37 @@
-name: Bug
-description: Something broken in setup, a skill, an agent, or the docs.
+name: Error / Bug
+description: Algo roto en el setup, una skill, un agente o la documentación.
 title: "[bug] "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Use this for **reproducible** problems. Questions and ideas → [Discussions](https://github.com/juanmlf/cursor-ai-tools/discussions/new/choose).
-        Do not include secrets, internal URLs, or personal data.
+        Usá esto para problemas **reproducibles**. Preguntas e ideas → [Discussions](https://github.com/juanmlf/cursor-ai-tools/discussions/new/choose).
+        No incluyas secretos, URLs internas ni datos personales.
+
+        Prefer English? Use the **Bug (English)** template.
   - type: dropdown
     id: area
     attributes:
-      label: Area
+      label: Área
       options:
-        - setup.sh / installation
+        - setup.sh / instalación
         - skill
         - agent
         - rule
         - docs / README
-        - other
+        - otro
     validations:
       required: true
   - type: input
     id: skill_or_agent
     attributes:
-      label: Skill or agent name (if applicable)
-      placeholder: e.g. jira-ticket-generator, commit-formatter
+      label: Nombre de la skill o agente (si aplica)
+      placeholder: ej. jira-ticket-generator, commit-formatter
   - type: textarea
     id: steps
     attributes:
-      label: Steps to reproduce
+      label: Pasos para reproducir
       placeholder: |
         1. …
         2. …
@@ -39,33 +41,33 @@ body:
   - type: textarea
     id: expected
     attributes:
-      label: Expected behavior
+      label: Comportamiento esperado
     validations:
       required: true
   - type: textarea
     id: actual
     attributes:
-      label: Actual behavior
+      label: Comportamiento actual
     validations:
       required: true
   - type: dropdown
     id: os
     attributes:
-      label: OS (optional)
+      label: Sistema operativo (opcional)
       options:
         - macOS
         - Linux
         - Windows (WSL2)
-        - Other
+        - Otro
   - type: input
     id: cursor_version
     attributes:
-      label: Cursor version (optional)
-      placeholder: e.g. from Cursor → About
+      label: Versión de Cursor (opcional)
+      placeholder: ej. Cursor → About
   - type: textarea
     id: evidence
     attributes:
-      label: Screenshots or videos (optional)
-      description: Drag and drop or paste images/videos here (GitHub attaches them to the issue). Redact secrets and internal data first.
+      label: Capturas o videos (opcional)
+      description: Arrastrá o pegá imágenes/videos acá (GitHub los adjunta al issue). Redactá secretos y datos internos antes.
       placeholder: |
-        e.g. screenshot of the error, short screen recording of the failing step…
+        ej. captura del error, grabación corta del paso que falla…

@@ -1,30 +1,32 @@
-name: Docs or setup friction
-description: You got stuck following the README or setup.sh (not a runtime bug).
+name: Docs o setup
+description: Te trabaste con el README o setup.sh (no es un bug de runtime).
 title: "[docs] "
 labels: ["documentation"]
 body:
   - type: markdown
     attributes:
       value: |
-        For open-ended “how do I…?” questions, prefer [Discussions → Q&A](https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=q-a).
-        Use this issue when a specific doc section or setup step is wrong or missing.
+        Para preguntas abiertas (“¿cómo hago…?”), preferí [Discussions → Q&A](https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=q-a).
+        Usá este issue cuando una sección concreta de la docs o un paso del setup esté mal o falte.
+
+        Prefer English? Use the **Docs or setup friction (English)** template.
   - type: input
     id: where
     attributes:
-      label: Where did you get stuck?
-      description: README section, command, or file path.
-      placeholder: e.g. Instalación paso a paso → ./setup.sh --team
+      label: ¿Dónde te trabaste?
+      description: Sección del README, comando o path de archivo.
+      placeholder: ej. Instalación paso a paso → ./setup.sh --team
     validations:
       required: true
   - type: textarea
     id: what_happened
     attributes:
-      label: What happened?
-      placeholder: Error message, missing step, unclear wording…
+      label: ¿Qué pasó?
+      placeholder: Mensaje de error, paso faltante, texto poco claro…
     validations:
       required: true
   - type: textarea
     id: suggestion
     attributes:
-      label: Suggested fix (optional)
-      placeholder: What would have helped?
+      label: Mejora sugerida (opcional)
+      placeholder: ¿Qué te hubiera ayudado?
