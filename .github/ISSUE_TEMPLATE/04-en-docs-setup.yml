@@ -1,5 +1,5 @@
-name: Docs or setup friction (English)
-description: You got stuck following the README or setup.sh (not a runtime bug).
+name: "Issue · Docs or setup (English)"
+description: Open an issue — you got stuck following the README or setup.sh (not a runtime bug).
 title: "[docs] "
 labels: ["documentation"]
 body:
@@ -9,7 +9,7 @@ body:
         For open-ended “how do I…?” questions, prefer [Discussions → Q&A](https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=q-a).
         Use this issue when a specific doc section or setup step is wrong or missing.
 
-        Preferís español → usá la plantilla **Docs o setup / Docs or setup friction**.
+        Preferís español → usá la plantilla **Issue · Docs o setup**.
   - type: input
     id: where
     attributes:

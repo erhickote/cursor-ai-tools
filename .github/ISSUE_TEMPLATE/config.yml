@@ -1,20 +1,16 @@
 blank_issues_enabled: false
+# GitHub renders templates + contact_links as one flat chooser (no visual
+# sections). Order: numbered ES issue templates, then EN templates (by
+# filename), then these links. Names use "Discussions ·" so the split from
+# "Issue ·" templates is obvious. One bilingual link per category (no EN/ES
+# duplicates) to keep the chooser short.
 contact_links:
-  - name: Preguntas y ayuda (Discussions → Q&A)
+  - name: "Discussions · Preguntas / Q&A"
     url: https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=q-a
-    about: ¿Cómo lo instalo, lo adapto a mi equipo o uso una skill? Empezá acá — no en Issues.
-  - name: Ideas de skills o mejoras (Discussions → Ideas)
+    about: "¿Cómo lo instalo o adapto? Ask here — do not open an issue. / Empezá acá, no abras un issue."
+  - name: "Discussions · Ideas / mejoras"
     url: https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=ideas
-    about: Proponé una skill, flujo o mejora del README antes de abrir un issue.
-  - name: Show and tell (Discussions)
+    about: "Proponé una skill o mejora / Propose a skill or improvement — before opening an issue."
+  - name: "Discussions · Show and tell"
     url: https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=show-and-tell
-    about: Contá cómo adaptaste agents, rules o skills a tu contexto.
-  - name: Questions and help (Discussions → Q&A)
-    url: https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=q-a
-    about: How do I install this, adapt it to my team, or use a skill? Start here — not in Issues.
-  - name: Ideas for skills or improvements (Discussions → Ideas)
-    url: https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=ideas
-    about: Propose a new skill, workflow, or README improvement before opening an issue.
-  - name: Show and tell — English (Discussions)
-    url: https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=show-and-tell
-    about: Share how you adapted agents, rules, or skills in your context.
+    about: "Contá cómo lo adaptaste / Share how you adapted agents, rules, or skills."

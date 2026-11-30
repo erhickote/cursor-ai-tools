@@ -170,18 +170,6 @@ Cada skill tiene un `SKILL.md` (lo que lee el agente) y un `README.md` (la expli
 
 ---
 
-## Tests y CI
-
-En cada pull request corre el workflow **AI tools tests** (`.github/workflows/pr-ai-tools-tests.yml`): valida estructura de agents/rules/skills, el inventario versionado, contratos de comportamiento (fragmentos que garantizan los mismos resultados esperados) y un smoke de `setup.sh`.
-
-```bash
-python3 tests/run.py
-```
-
-Detalle de capas, cómo actualizar el inventario y cómo agregar fixtures: [`tests/README.md`](tests/README.md).
-
----
-
 ## Roles
 
 | Rol | Flag | Qué aporta al agente |
@@ -274,13 +262,6 @@ Antes de commitear, revisá que no se cuelen datos privados: `git diff --cached`
 
 ---
 
-## Mantener actualizado
-
-- **Cambió un archivo existente:** `git pull` alcanza; los symlinks apuntan al archivo vivo.
-- **Se agregó o renombró una rule, skill o equipo:** volver a correr `./setup.sh` (o con tus flags). Crea los symlinks nuevos y limpia los rotos.
-
----
-
 ## Integraciones (MCP)
 
 ### Atlassian (Jira / Confluence)
@@ -297,15 +278,6 @@ Necesario para las skills que crean o leen tickets.
 - **Slack:** lo usan `sprint-planning-assistant` (Paso 9) y las skills de `mobile-core` que leen o publican en canales. El bot o usuario del MCP tiene que ser miembro de los canales.
 - **Google Drive:** lo usan `review-prd-readiness` y `track-collaborator-objectives` para leer documentos.
 - **Browser MCP** (por ejemplo `npx @playwright/mcp@latest` con `--user-data-dir` persistente): lo usan las skills que leen planillas de Google Sheets. La primera vez iniciás sesión en Google en esa ventana.
-
----
-
-## Solución de problemas
-
-- **"Unauthorized" al crear un ticket:** la sesión de Atlassian expiró. Volvé a **Settings → MCP → Atlassian → Authenticate**.
-- **El agente no reconoce Jira:** verificá que el chat esté en modo **Agent** y que el servidor Atlassian figure como conectado.
-- **El agente pregunta valores que ya conocés:** faltan en el `*.local.mdc` del equipo. Cargalos ahí y corré `./setup.sh --team <equipo>`.
-- **Una skill renombrada sigue apareciendo con el nombre viejo:** corré `./setup.sh` para que limpie los symlinks rotos.
 
 ---
 

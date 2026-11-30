@@ -1,5 +1,5 @@
-name: Docs o setup
-description: Te trabaste con el README o setup.sh (no es un bug de runtime).
+name: "Issue · Docs o setup"
+description: Abrí un issue — te trabaste con el README o setup.sh (no es un bug de runtime).
 title: "[docs] "
 labels: ["documentation"]
 body:
@@ -9,7 +9,7 @@ body:
         Para preguntas abiertas (“¿cómo hago…?”), preferí [Discussions → Q&A](https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=q-a).
         Usá este issue cuando una sección concreta de la docs o un paso del setup esté mal o falte.
 
-        Prefer English? Use the **Docs or setup friction (English)** template.
+        Prefer English? Use the **Issue · Docs or setup (English)** template.
   - type: input
     id: where
     attributes:
