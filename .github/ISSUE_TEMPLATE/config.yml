@@ -1,0 +1,20 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Preguntas y ayuda (Discussions → Q&A)
+    url: https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=q-a
+    about: ¿Cómo lo instalo, lo adapto a mi equipo o uso una skill? Empezá acá — no en Issues.
+  - name: Ideas de skills o mejoras (Discussions → Ideas)
+    url: https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=ideas
+    about: Proponé una skill, flujo o mejora del README antes de abrir un issue.
+  - name: Show and tell (Discussions)
+    url: https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=show-and-tell
+    about: Contá cómo adaptaste agents, rules o skills a tu contexto.
+  - name: Questions and help (Discussions → Q&A)
+    url: https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=q-a
+    about: How do I install this, adapt it to my team, or use a skill? Start here — not in Issues.
+  - name: Ideas for skills or improvements (Discussions → Ideas)
+    url: https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=ideas
+    about: Propose a new skill, workflow, or README improvement before opening an issue.
+  - name: Show and tell — English (Discussions)
+    url: https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=show-and-tell
+    about: Share how you adapted agents, rules, or skills in your context.

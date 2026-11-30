@@ -20,6 +20,22 @@ Todo se instala como **symlinks** al repo: un `git pull` actualiza lo que Cursor
 
 ---
 
+## Comunidad y feedback
+
+Si llegaste desde LinkedIn u otra red: este repo es el lugar para continuar la conversación.
+
+| Querés… | Usá |
+|---|---|
+| Preguntar cómo instalarlo o adaptarlo a tu equipo | [Discussions → Q&A](https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=q-a) |
+| Proponer una skill o mejora | [Discussions → Ideas](https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=ideas) |
+| Mostrar cómo lo usaste en tu contexto | [Discussions → Show and tell](https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=show-and-tell) |
+| Reportar un bug concreto (setup, skill, docs) | [Issues](https://github.com/juanmlf/cursor-ai-tools/issues/new/choose) |
+| Contribuir código o docs | [CONTRIBUTING.md](CONTRIBUTING.md) ([EN](CONTRIBUTING.en.md)) |
+
+Preferimos **Discussions** para dudas e ideas. Los **Issues** quedan para trabajo accionable ya acotado.
+
+---
+
 ## Requisitos
 
 - **[Cursor Desktop](https://www.cursor.com/download)**.
@@ -34,7 +50,7 @@ Todo se instala como **symlinks** al repo: un `git pull` actualiza lo que Cursor
 **1. Clonar el repo en una carpeta permanente** (los symlinks apuntan ahí; no lo muevas después):
 
 ```bash
-git clone https://github.com/<owner>/cursor-ai-tools.git ~/cursor-ai-tools
+git clone https://github.com/juanmlf/cursor-ai-tools.git ~/cursor-ai-tools
 cd ~/cursor-ai-tools
 ```
 

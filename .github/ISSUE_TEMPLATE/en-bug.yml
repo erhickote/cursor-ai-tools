@@ -1,0 +1,73 @@
+name: Bug (English)
+description: Something broken in setup, a skill, an agent, or the docs.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this for **reproducible** problems. Questions and ideas → [Discussions](https://github.com/juanmlf/cursor-ai-tools/discussions/new/choose).
+        Do not include secrets, internal URLs, or personal data.
+
+        Preferís español → usá la plantilla **Error / Bug**.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - setup.sh / installation
+        - skill
+        - agent
+        - rule
+        - docs / README
+        - other
+    validations:
+      required: true
+  - type: input
+    id: skill_or_agent
+    attributes:
+      label: Skill or agent name (if applicable)
+      placeholder: e.g. jira-ticket-generator, commit-formatter
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. …
+        2. …
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS (optional)
+      options:
+        - macOS
+        - Linux
+        - Windows (WSL2)
+        - Other
+  - type: input
+    id: cursor_version
+    attributes:
+      label: Cursor version (optional)
+      placeholder: e.g. from Cursor → About
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or videos (optional)
+      description: Drag and drop or paste images/videos here (GitHub attaches them to the issue). Redact secrets and internal data first.
+      placeholder: |
+        e.g. screenshot of the error, short screen recording of the failing step…
