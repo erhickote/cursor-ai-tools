@@ -1,5 +1,5 @@
-name: Error / Bug
-description: Algo roto en el setup, una skill, un agente o la documentación.
+name: "Issue · Error / Bug"
+description: Abrí un issue — algo roto en el setup, una skill, un agente o la docs.
 title: "[bug] "
 labels: ["bug"]
 body:
@@ -9,7 +9,7 @@ body:
         Usá esto para problemas **reproducibles**. Preguntas e ideas → [Discussions](https://github.com/juanmlf/cursor-ai-tools/discussions/new/choose).
         No incluyas secretos, URLs internas ni datos personales.
 
-        Prefer English? Use the **Bug (English)** template.
+        Prefer English? Use the **Issue · Bug (English)** template.
   - type: dropdown
     id: area
     attributes:

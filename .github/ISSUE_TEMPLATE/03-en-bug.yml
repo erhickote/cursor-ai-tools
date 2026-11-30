@@ -1,5 +1,5 @@
-name: Bug (English)
-description: Something broken in setup, a skill, an agent, or the docs.
+name: "Issue · Bug (English)"
+description: Open an issue — something broken in setup, a skill, an agent, or the docs.
 title: "[bug] "
 labels: ["bug"]
 body:
@@ -9,7 +9,7 @@ body:
         Use this for **reproducible** problems. Questions and ideas → [Discussions](https://github.com/juanmlf/cursor-ai-tools/discussions/new/choose).
         Do not include secrets, internal URLs, or personal data.
 
-        Preferís español → usá la plantilla **Error / Bug**.
+        Preferís español → usá la plantilla **Issue · Error / Bug**.
   - type: dropdown
     id: area
     attributes:
