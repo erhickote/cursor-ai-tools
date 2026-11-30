@@ -1,33 +1,35 @@
-# Contributing
+# Contribuir
 
-Thanks for taking an interest in `cursor-ai-tools`. This repo packages Cursor **agents**, **rules**, and **skills** for engineering teams. Org-specific data stays out of git (see the README’s local-config section).
+Gracias por interesarte en `cursor-ai-tools`. Este repo empaqueta **agents**, **rules** y **skills** de Cursor para equipos de ingeniería. Los datos propios de cada organización quedan fuera de git (ver la sección de configuración local del README).
 
-## Where to start (intake)
+[English version → `CONTRIBUTING.en.md`](CONTRIBUTING.en.md)
 
-| You want to… | Use |
+## Por dónde empezar (intake)
+
+| Querés… | Usá |
 |---|---|
-| Ask how to install or adapt this to your team | [Discussions → Q&A](https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=q-a) |
-| Propose a new skill or improvement | [Discussions → Ideas](https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=ideas) |
-| Share how you used it | [Discussions → Show and tell](https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=show-and-tell) |
-| Report a concrete bug (setup, skill, docs) | [Issues](https://github.com/juanmlf/cursor-ai-tools/issues/new/choose) (use a template) |
-| Contribute code or docs | Open a pull request (below) |
+| Preguntar cómo instalarlo o adaptarlo a tu equipo | [Discussions → Q&A](https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=q-a) |
+| Proponer una skill o mejora | [Discussions → Ideas](https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=ideas) |
+| Mostrar cómo lo usaste | [Discussions → Show and tell](https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=show-and-tell) |
+| Reportar un bug concreto (setup, skill, docs) | [Issues](https://github.com/juanmlf/cursor-ai-tools/issues/new/choose) (usá una plantilla) |
+| Contribuir código o docs | Abrí un pull request (abajo) |
 
-**Discussions first** for questions and early ideas. **Issues** are for confirmed, actionable work. Prefer public Discussions over DMs so answers help the next person.
+**Discussions primero** para preguntas e ideas tempranas. Los **Issues** son para trabajo accionable ya confirmado. Preferí Discussions públicas antes que DMs: así la respuesta le sirve a más gente.
 
-Please do **not** paste secrets, internal URLs, employee data, or proprietary roadmaps into issues or discussions. Use placeholders.
+No pegues secretos, URLs internas, datos de personas ni roadmaps propietarios en issues o discussions. Usá placeholders.
 
 ## Pull requests
 
-1. Fork the repository (or push a feature branch if you are a collaborator).
-2. Keep org-private values in ignored `*.local.mdc` / local folders — never commit them.
-3. Open a pull request against `main`.
-4. Merging into `main` requires **approval from the repository Admin (`@juanmlf`)**.
+1. Hacé fork del repositorio (o empujá una feature branch si sos colaborador).
+2. Mantené valores privados de la org en `*.local.mdc` / carpetas locales ignoradas — nunca los commitees.
+3. Abrí un pull request contra `main`.
+4. El merge a `main` requiere **aprobación del Admin del repositorio (`@juanmlf`)**.
 
-`main` is protected by a repository ruleset: direct pushes, force-pushes, and merges without Admin approval are blocked. Code ownership is declared in [`.github/CODEOWNERS`](.github/CODEOWNERS).
+`main` está protegido por un ruleset: pushes directos, force-pushes y merges sin aprobación del Admin están bloqueados. La ownership está en [`.github/CODEOWNERS`](.github/CODEOWNERS).
 
-### Skills and rules PRs
+### PRs de skills y rules
 
-- Every skill folder needs `SKILL.md` + `README.md` (and `name` matching the folder).
-- Prefer lean `SKILL.md` bodies; put long templates and edge cases in `reference.md` / `references/`.
-- Team-specific skills live under `skills/teams/<team>/`.
-- Run the repo tests when you change structure, setup, or CI: see [`tests/README.md`](tests/README.md).
+- Cada carpeta de skill necesita `SKILL.md` + `README.md` (y el `name` tiene que coincidir con la carpeta).
+- Preferí bodies lean en `SKILL.md`; plantillas largas y edge cases en `reference.md` / `references/`.
+- Las skills de un equipo viven en `skills/teams/<equipo>/`.
+- Corré los tests del repo si cambiás estructura, setup o CI: ver [`tests/README.md`](tests/README.md).

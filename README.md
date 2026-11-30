@@ -30,7 +30,7 @@ Si llegaste desde LinkedIn u otra red: este repo es el lugar para continuar la c
 | Proponer una skill o mejora | [Discussions → Ideas](https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=ideas) |
 | Mostrar cómo lo usaste en tu contexto | [Discussions → Show and tell](https://github.com/juanmlf/cursor-ai-tools/discussions/new?category=show-and-tell) |
 | Reportar un bug concreto (setup, skill, docs) | [Issues](https://github.com/juanmlf/cursor-ai-tools/issues/new/choose) |
-| Contribuir código o docs | [CONTRIBUTING.md](CONTRIBUTING.md) |
+| Contribuir código o docs | [CONTRIBUTING.md](CONTRIBUTING.md) ([EN](CONTRIBUTING.en.md)) |
 
 Preferimos **Discussions** para dudas e ideas. Los **Issues** quedan para trabajo accionable ya acotado.
 
