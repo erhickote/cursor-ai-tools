@@ -188,8 +188,6 @@ Los roles son universales entre equipos; lo que cambia por equipo es el contexto
 |---|---|---|
 | `mobile-core` | Flutter, Node.js/Fastify, AWS | Configurado (con skills propias) |
 | `backoffice-core` | Next.js, React, NestJS, Fastify, TypeScript | Configurado |
-| `web-core` | — | Template, pendiente de completar |
-| `ds-core` | — | Pendiente de configurar |
 
 Archivos de cada equipo en `rules/teams/<equipo>/`:
 
